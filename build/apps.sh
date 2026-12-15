@@ -38,8 +38,13 @@ wget "https://github.com/runpod/runpodctl/releases/download/${RUNPODCTL_VERSION}
     chmod a+x runpodctl && \
     mv runpodctl /usr/local/bin
 
-# Install croc
-curl https://getcroc.schollz.com | bash
+# Install croc, pinned because the installer resolves the latest release
+# through the GitHub API, which gets rate limited on shared CI runners
+CROC_VERSION="v11.7.3"
+curl -fsSL "https://github.com/schollz/croc/releases/download/${CROC_VERSION}/croc_${CROC_VERSION}_Linux-64bit.tar.gz" -o /tmp/croc.tar.gz
+tar -xzf /tmp/croc.tar.gz -C /usr/local/bin croc croc-update
+chown 0:0 /usr/local/bin/croc /usr/local/bin/croc-update
+rm -f /tmp/croc.tar.gz
 
 # Install speedtest CLI
 # curl -s https://packagecloud.io/install/repositories/ookla/speedtest-cli/script.deb.sh | bash && \
