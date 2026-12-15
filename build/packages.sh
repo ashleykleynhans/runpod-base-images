@@ -6,8 +6,6 @@ apt install -y --no-install-recommends \
     software-properties-common \
     python3-pip \
     python3-dev \
-    nodejs \
-    npm \
     bash \
     dos2unix \
     git \
@@ -54,6 +52,14 @@ apt install -y --no-install-recommends \
     libtcmalloc-minimal4 \
     apt-transport-https \
     ca-certificates
+
+# Install Node.js 22 LTS from NodeSource, the Ubuntu 22.04 repos only ship Node.js 12
+curl -fsSL https://deb.nodesource.com/setup_22.x -o /tmp/nodesource_setup.sh
+bash /tmp/nodesource_setup.sh
+rm -f /tmp/nodesource_setup.sh
+apt install -y --no-install-recommends nodejs
+NODE_VERSION="$(node --version)"
+[[ "${NODE_VERSION}" == v22.* ]] || { echo "Node.js 22 install failed: ${NODE_VERSION}"; exit 1; }
 
 if [ -n "${PYTHON_VERSION}" ]; then
     # Install Python from deadsnakes PPA

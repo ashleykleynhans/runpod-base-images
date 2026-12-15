@@ -7,11 +7,11 @@ variable "REGISTRY_USER" {
 }
 
 variable "RELEASE" {
-    default = "2.6.3"
+    default = "2.7.0"
 }
 
 variable "RUNPODCTL_VERSION" {
-    default = "v3.0.1"
+    default = "v3.2.0"
 }
 
 group "default" {

@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## 2026-12-15
+
+- Install Node.js 22 LTS from the NodeSource repository. The Ubuntu 22.04
+  repositories only ship Node.js 12, and npm now comes bundled with nodejs.
+- Bump runpodctl to version v3.2.0.
+- Bumped release to 2.7.0.
+
 ## 2026-10-28
 
 - Added `py311-cu132-torch2150` target for Python 3.11 + CUDA 13.2 + torch 2.15.0.
