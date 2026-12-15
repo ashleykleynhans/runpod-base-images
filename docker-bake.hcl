@@ -7,7 +7,7 @@ variable "REGISTRY_USER" {
 }
 
 variable "RELEASE" {
-    default = "2.7.0"
+    default = "2.7.1"
 }
 
 variable "RUNPODCTL_VERSION" {

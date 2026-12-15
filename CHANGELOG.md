@@ -5,7 +5,9 @@
 - Install Node.js 22 LTS from the NodeSource repository. The Ubuntu 22.04
   repositories only ship Node.js 12, and npm now comes bundled with nodejs.
 - Bump runpodctl to version v3.2.0.
-- Bumped release to 2.7.0.
+- Pin croc to v11.7.3 instead of resolving the latest release through the
+  GitHub API, which gets rate limited with HTTP 403 on shared CI runners.
+- Bumped release to 2.7.1.
 
 ## 2026-10-28
 
