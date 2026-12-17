@@ -1,5 +1,15 @@
 # CHANGELOG
 
+## 2026-12-17
+
+- Added `py311-cu132-torch2160` target for Python 3.11 + CUDA 13.2 + torch 2.16.0.
+- Added `py312-cu132-torch2160` target for Python 3.12 + CUDA 13.2 + torch 2.16.0.
+- Added `py313-cu132-torch2160` target for Python 3.13 + CUDA 13.2 + torch 2.16.0.
+- Added `py314-cu132-torch2160` target for Python 3.14 + CUDA 13.2 + torch 2.16.0.
+- Added `py315-cu132-torch2160` target for Python 3.15 + CUDA 13.2 + torch 2.16.0.
+- Updated default build group to CUDA 13.2 torch 2.16.0.
+- Bumped release to 2.7.2.
+
 ## 2026-12-15
 
 - Install Node.js 22 LTS from the NodeSource repository. The Ubuntu 22.04
@@ -7,7 +17,6 @@
 - Bump runpodctl to version v3.2.0.
 - Pin croc to v11.7.3 instead of resolving the latest release through the
   GitHub API, which gets rate limited with HTTP 403 on shared CI runners.
-- Bumped release to 2.7.1.
 
 ## 2026-10-28
 
